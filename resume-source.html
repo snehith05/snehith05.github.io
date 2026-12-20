@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ponnapula Snehith Shree Prannav · Résumé</title>
+<!--
+  Source of resume.pdf. To update the PDF: edit this file, open it in Chrome, press Ctrl+P,
+  choose "Save as PDF", paper A4, margins "None", tick "Background graphics", and save it over resume.pdf.
+  It must stay one page: check the print preview says "1 sheet of paper".
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #0F172A; --ink-2: #334155; --muted: #64748B; --faint: #94A3B8;
+    --line: #E2E8F0; --accent: #6366F1; --link: #4F46E5;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; }
+  body {
+    width: 210mm; min-height: 297mm; padding: 12mm 14mm 8mm;
+    font: 9.6pt/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink-2);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, p, ul { margin: 0; }
+  ul { padding-left: 13px; }
+  li + li { margin-top: 2px; }
+  li::marker { color: var(--accent); }
+  b { color: var(--ink); font-weight: 600; }
+
+  /* header */
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .id { display: flex; align-items: center; gap: 12px; }
+  .mark { width: 38px; height: 38px; flex: none; }
+  h1 { font-size: 17.5pt; line-height: 1.1; color: var(--ink); white-space: nowrap; }
+  .role { color: var(--accent); font-weight: 600; font-size: 10pt; margin-top: 1px; }
+  .contact { font-size: 8.4pt; color: #475569; text-align: right; line-height: 1.65; white-space: nowrap; }
+  .summary { margin-top: 13px; padding: 10px 14px; border-radius: 10px; background: linear-gradient(90deg, #EEF2FF, #ECFEFF); }
+
+  h2 { font-size: 8.8pt; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); margin: 15px 0 8px; }
+
+  /* project cards */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .card, .box { border: 1px solid var(--line); border-radius: 10px; padding: 10px 13px; }
+  .card { display: flex; flex-direction: column; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  h3 { font-size: 10.5pt; color: var(--ink); }
+  .when { flex: none; font-size: 8pt; color: var(--faint); }
+  .what { font-size: 9pt; color: #475569; }
+  .metric { display: flex; align-items: baseline; gap: 6px; margin: 6px 0 5px; }
+  .metric strong { font-size: 16pt; line-height: 1; font-weight: 700; background: linear-gradient(90deg, #6366F1, #06B6D4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .metric span { font-size: 8.4pt; color: var(--muted); }
+  .card ul { font-size: 9pt; flex: 1; }
+  .stack { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 8pt; color: var(--faint); }
+  .stack a { color: var(--link); white-space: nowrap; }
+
+  /* smaller projects */
+  .mini { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+  .mini .box { padding: 8px 11px; }
+  .mini h3 { font-size: 9.6pt; }
+  .mini p { font-size: 8.5pt; color: var(--muted); line-height: 1.45; margin-top: 1px; }
+
+  /* bottom row */
+  .three { display: grid; grid-template-columns: 1fr 1.08fr 1.42fr; gap: 9px; margin-top: 15px; }
+  .box h2 { margin: 0 0 7px; }
+  .box p { font-size: 9pt; }
+  .hack { font-size: 9pt; line-height: 1.4; }
+  .hack + .hack { margin-top: 6px; }
+  .hack small { color: var(--faint); }
+  .sk + .sk { margin-top: 6px; }
+  .sk > span { display: block; font-size: 7.8pt; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 3px; }
+  .tags i { font-style: normal; font-size: 7.9pt; padding: 0 7px; border-radius: 5px; background: #F1F5F9; color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="id">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><g fill="url(#g)"><rect x="15" y="2" width="8" height="8" rx="2"/><rect x="24" y="2" width="8" height="8" rx="2"/><rect x="33" y="2" width="8" height="8" rx="2"/><rect x="6" y="11" width="8" height="8" rx="2"/><rect x="15" y="20" width="8" height="8" rx="2"/><rect x="24" y="20" width="8" height="8" rx="2"/><rect x="33" y="29" width="8" height="8" rx="2"/><rect x="6" y="38" width="8" height="8" rx="2"/><rect x="15" y="38" width="8" height="8" rx="2"/><rect x="24" y="38" width="8" height="8" rx="2"/></g></svg>
+      <div>
+        <h1>Ponnapula Snehith Shree Prannav</h1>
+        <p class="role">AI Engineer · Agent Safety &amp; Full-Stack</p>
+      </div>
+    </div>
+    <p class="contact">
+      +91-8500553992 · <a href="mailto:ponnapulas11nov@gmail.com">ponnapulas11nov@gmail.com</a><br>
+      <a href="https://snehith05.github.io">snehith05.github.io</a> · <a href="https://github.com/snehith05">github.com/snehith05</a><br>
+      <a href="https://www.linkedin.com/in/snehith-shree-prannav-ponnapula/">in/snehith-shree-prannav-ponnapula</a>
+    </p>
+  </div>
+  <p class="summary">Computer Science undergraduate who builds AI systems and the guardrails around them, and backs every claim with tests and benchmarks. Seeking software and AI engineering internships.</p>
+</header>
+
+<h2>Featured projects</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="row"><h3>AEGIS</h3><span class="when">Oct 2026</span></div>
+    <p class="what">Runtime firewall for AI agents · Team lead, DevHost</p>
+    <div class="metric"><strong>~0.3 ms</strong><span>per decision</span></div>
+    <ul>
+      <li>Led a team of 4 to build a policy engine that allows, masks, holds or blocks every AI-agent action.</li>
+      <li>Stops prompt-injected payments and PII leaks; <b>52 tests</b>, red-team losses <b>₹5.27 lakh → ₹0</b>.</li>
+    </ul>
+    <p class="stack">Python · FastAPI · Pydantic · pytest · Docker · <a href="https://github.com/snehith05/CodeVanta-AEGIS">github.com/snehith05/CodeVanta-AEGIS</a></p>
+  </div>
+
+  <div class="card">
+    <div class="row"><h3>Project Akasha</h3><span class="when">Mar 2026 – Present</span></div>
+    <p class="what">Voice-first desktop assistant</p>
+    <div class="metric"><strong>13</strong><span>voice skills</span></div>
+    <ul>
+      <li>Splits one spoken request into parallel skill calls, matched by meaning with sentence embeddings.</li>
+      <li>Security policy gates risky actions like deleting files; offline speech recognition and voiceprint login.</li>
+    </ul>
+    <p class="stack">Python · Node.js · TensorFlow.js · Vosk · Gemini · Electron</p>
+  </div>
+
+  <div class="card">
+    <div class="row"><h3>Repelnt</h3><span class="when">2026</span></div>
+    <p class="what">Gateway that feeds rogue AI scrapers believable fiction</p>
+    <div class="metric"><strong>0/10</strong><span>facts leaked to scrapers</span></div>
+    <ul>
+      <li>Serves rogue scrapers a decoy: a model answered <b>10/10</b> questions from the real page, <b>0/10</b> from the decoy.</li>
+      <li>Plausibility violations cut from 13 to 0; Kotlin port runs on Android.</li>
+    </ul>
+    <p class="stack">Python · FastAPI · Ollama · Kotlin · <a href="https://github.com/snehith05/replent_ai">github.com/snehith05/replent_ai</a></p>
+  </div>
+
+  <div class="card">
+    <div class="row"><h3>Chai Time English</h3><span class="when">Oct 2026</span></div>
+    <p class="what">Speaking-first English tutor · live</p>
+    <div class="metric"><strong>80 KB</strong><span>Android app</span></div>
+    <ul>
+      <li>Built for my mother: 12 India-set role-plays with per&#8209;word pronunciation feedback.</li>
+      <li>Claude-powered, with Indian English speech recognition; web app plus native Android app.</li>
+    </ul>
+    <p class="stack">JavaScript · Web Speech API · Claude API · Android · <a href="https://chai-time-english.vercel.app">chai-time-english.vercel.app</a></p>
+  </div>
+
+</div>
+
+<h2>More projects</h2>
+<div class="mini">
+  <div class="box"><h3>THE 3026 ROBOT</h3><p>22k-line AI civilization simulation in Three.js · 37 tests</p></div>
+  <div class="box"><h3>StudentLife</h3><p>Reproduced an ACM UbiComp study; re-tested 41 correlations</p></div>
+  <div class="box"><h3>Pixel Duel</h3><p>Real-time coding battles · team of 4, built the backend</p></div>
+  <div class="box"><h3>VeriLens</h3><p>Deepfake explanations and a webcam liveness check</p></div>
+</div>
+
+<div class="three">
+  <div class="box">
+    <h2>Education</h2>
+    <p><b>NMAM Institute of Technology</b><br>B.Tech in Computer Science<br>Nitte (Deemed to be University), Karnataka<br><span style="color:var(--faint)">Expected May 2028</span></p>
+  </div>
+  <div class="box">
+    <h2>Hackathons</h2>
+    <div class="hack"><b>DevHost 2026</b> <small>· Oct 2026</small><br>Team lead · built AEGIS</div>
+    <div class="hack"><b>ACM Hackathon</b> <small>· Oct 2026</small><br>Built VeriLens</div>
+    <div class="hack"><b>Smart India Hackathon</b> <small>· 2026</small><br>OceanEmbed · ocean temp. model</div>
+    <div class="hack"><b>DUHacks 5.0</b> <small>· Jan 2026</small><br>Real-time blood donor network</div>
+  </div>
+  <div class="box">
+    <h2>Skills</h2>
+    <div class="sk"><span>Languages</span><div class="tags"><i>Python</i><i>JavaScript</i><i>TypeScript</i><i>Java</i><i>Kotlin</i><i>C</i><i>SQL</i></div></div>
+    <div class="sk"><span>AI / ML</span><div class="tags"><i>LLM APIs</i><i>RAG</i><i>Embeddings</i><i>Agent guardrails</i><i>TensorFlow.js</i><i>scikit-learn</i></div></div>
+    <div class="sk"><span>Web</span><div class="tags"><i>FastAPI</i><i>Node.js</i><i>React</i><i>WebSockets</i><i>Tailwind</i><i>Three.js</i></div></div>
+    <div class="sk"><span>Tools</span><div class="tags"><i>Git</i><i>Docker</i><i>Linux</i><i>pytest</i><i>MongoDB</i><i>SQLite</i><i>Vercel</i></div></div>
+  </div>
+</div>
+
+</body>
+</html>
